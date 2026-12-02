@@ -42,13 +42,14 @@
 
 | Project | What it is |
 | --- | --- |
+| [**DevDeck**](https://github.com/Munawarhussain729/devdeck) | Turns a USB-connected Android phone into a live dashboard for Claude Code and opencode on a Mac: session status, permission approvals, tmux control. Zero npm dependencies. |
 | [**Uniskin**](https://github.com/Munawarhussain729/uniskin) · [demo](https://uniskin-css.vercel.app) | Tailwind CSS v4 plugin on npm: one `ui-*` class vocabulary, swappable skins (shadcn/ui, daisyUI, Bootstrap, Flowbite, Radix). CSS only. |
 | [**MindVault**](https://github.com/Munawarhussain729/mindVault) | Private notes app with tags and search. Django REST + Next.js 16, JWT auth. |
 | [**Jarvus**](https://github.com/Munawarhussain729/jarvus) | Local-first, security-minded voice assistant for macOS (Ollama, MLX Whisper, Kokoro). |
 | [**Devin Control**](https://github.com/Munawarhussain729/devin-control) | Unofficial zero-dependency dashboard and PWA for Devin sessions. |
 | [**Morning Brief**](https://github.com/Munawarhussain729/morning-brief) | macOS app that ranks AI, dev and security news into a daily brief. |
 
-More case studies and writing at [my portfolio](https://munawar-hussain-portfolio.vercel.app/).
+More case studies and writing at [my portfolio](https://munawar-portfolio-kappa.vercel.app/).
 
 ---
 
@@ -88,7 +89,7 @@ More case studies and writing at [my portfolio](https://munawar-hussain-portfoli
   <a href="mailto:munawarhussa.7@gmail.com">
     <img src="https://img.shields.io/badge/-Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
-  <a href="https://munawar-hussain-portfolio.vercel.app/" target="_blank">
+  <a href="https://munawar-portfolio-kappa.vercel.app/" target="_blank">
     <img src="https://img.shields.io/badge/-Portfolio-24292e?style=for-the-badge&logo=GithubPages&logoColor=white" />
   </a>
 </p>
