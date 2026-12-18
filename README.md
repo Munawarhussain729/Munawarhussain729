@@ -38,6 +38,15 @@
 
 ---
 
+### 🚀 Products
+
+| Product | What it is |
+| --- | --- |
+| [**Zaikly**](https://zaikly.com) · [3D menu demo](https://menu.zaikly.com/menu/dhuaan-karahi-grill) | Restaurant platform for Pakistan: POS, table-QR menu with 3D dishes, and an AI ordering assistant. First pilot running in Multan. |
+| [**Campora**](https://www.camporaapp.com) | School operating system for Pakistani private schools: fees, WhatsApp reminders, attendance, results and parents. |
+
+---
+
 ### 🧑‍💻 Open Source
 
 | Project | What it is |
